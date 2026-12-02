@@ -5,8 +5,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  base: '/AI-storyteller-website/',
   return {
+     base: '/AI-storyteller-website/',
     plugins: [
       react(),
       tailwindcss(),
