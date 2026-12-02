@@ -1,0 +1,6 @@
+{
+  "name": "StorySphere AI",
+  "description": "Intelligent storytelling platform that transforms spreadsheets, documents, and plain text into grounded narratives, interactive visual diagrams, and data insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
